@@ -31,3 +31,6 @@
 [submodule "nullify-ctfd-theme"]
 	path = nullify-ctfd-theme
 	url = git@github.com:AaronVigal/nullify-ctfd-theme.git
+[submodule "ctfd-theme-attackpath"]
+	path = ctfd-theme-attackpath
+	url = git@github.com:0xrobiul/ctfd-theme-attackpath.git
